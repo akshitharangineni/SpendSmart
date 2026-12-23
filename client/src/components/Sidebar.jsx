@@ -1,0 +1,5 @@
+import { LayoutDashboard, ArrowLeftRight, Wallet, LogOut, CircleDollarSign } from 'lucide-react';
+export default function Sidebar({ page, setPage, user, logout }) {
+  const links = [{ id: 'overview', label: 'Overview', icon: LayoutDashboard }, { id: 'transactions', label: 'Transactions', icon: ArrowLeftRight }, { id: 'budgets', label: 'Budgets', icon: Wallet }];
+  return <aside className="sidebar"><div className="brand"><span className="brand-icon"><CircleDollarSign size={23}/></span><span>spend<span className="brand-accent">smart</span></span></div><div className="side-label">WORKSPACE</div><nav>{links.map(({ id, label, icon: Icon }) => <button key={id} className={`nav-link ${page === id ? 'active' : ''}`} onClick={() => setPage(id)}><Icon size={18}/>{label}</button>)}</nav><div className="sidebar-bottom"><div className="profile"><div className="avatar">{user?.name?.[0]?.toUpperCase() || 'U'}</div><div className="profile-copy"><strong>{user?.name}</strong><span>Personal account</span></div><button className="icon-button logout" title="Log out" onClick={logout}><LogOut size={17}/></button></div></div></aside>;
+}

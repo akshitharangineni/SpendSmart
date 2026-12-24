@@ -119,14 +119,34 @@ Automated tests are not currently configured.
 - Transaction history is limited to the latest 500 records.
 - A publicly hosted live demo is not currently available.
 
+
 ## AI Development Tool Usage – Code0
 
-Code0, a VS Code extension, was used during development for the following activities:
+Code0, a VS Code extension, was used during the development and improvement of SpendSmart for the following activities.
 
-1. **Codebase Exploration:** Analysed the existing frontend and backend architecture.
-2. **Authentication Review:** Explored the registration, login and JWT authentication flow.
-3. **Validation Audit:** Reviewed transaction validation and identified areas for improvement.
-4. **Validation Enhancement:** Assisted in implementing category length, amount precision and date validation.
-5. **Syntax Verification:** Checked the updated transaction controller for JavaScript syntax errors.
+### 1. Codebase Exploration
+- **How Code0 helped:** Analysed the frontend and backend structure and explained how React, Express and MongoDB interact.
+- **Independent verification:** Reviewed the project folders and relevant source files in VS Code.
+- **Outcome:** Gained a clearer understanding of the existing application architecture.
 
-The suggested changes were reviewed, and the application was independently verified through manual testing.
+### 2. Authentication Flow Analysis
+- **How Code0 helped:** Explained the registration and login flow, bcrypt password hashing and JWT-based authentication.
+- **Independent verification:** Reviewed the authentication context, backend routes and JWT middleware.
+- **Outcome:** Better understood how user authentication and protected API routes work.
+
+### 3. Transaction Validation Audit
+- **How Code0 helped:** Reviewed the transaction controller and identified improvements for category length, amount precision and date validation.
+- **Independent verification:** Examined the proposed validation conditions against the existing Mongoose model and application requirements.
+- **Outcome:** Identified specific validation improvements for more reliable transaction input handling.
+
+### 4. Transaction Validation Enhancement
+- **How Code0 helped:** Assisted in implementing category length validation, two-decimal amount validation and strict date validation, including leap-year handling.
+- **Independent verification:** Reviewed the updated controller and manually tested transaction creation and rejection of amounts with more than two decimal places.
+- **Outcome:** Improved server-side transaction input validation.
+
+### 5. Syntax Verification
+- **How Code0 helped:** Assisted in checking the updated transaction controller for JavaScript syntax errors.
+- **Independent verification:** Reviewed the command output from Node.js syntax checking.
+- **Outcome:** The updated controller passed the syntax check.
+
+Code0 was used as a development assistant. Its suggestions and changes were reviewed, and application behaviour was independently checked through manual testing.

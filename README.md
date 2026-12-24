@@ -80,3 +80,53 @@ spendsmart-mern/
 - Currency display is Indian Rupees (INR); amounts are stored as numeric values.
 - The dashboard totals are calculated from the user's transactions. The transaction list is capped at the latest 500 records in this starter implementation.
 - Before deploying, use a strong secret, configure production CORS origins, enable HTTPS, and add automated tests.
+
+## Screenshots and Demo
+
+## Application Screenshots
+
+### Login and Registration
+![Login and Registration](image-1.png)
+
+### Expense Dashboard
+![Expense Dashboard](image-2.png)
+
+### Add Transaction
+![Add Transaction](image-3.png)
+
+### Transaction History
+![Transaction History](image-4.png)
+
+### Monthly Budgets
+![Monthly Budgets](image-5.png)
+
+**Demo Video:** [Add your Google Drive demo video link here]
+
+## Testing
+
+The following workflows were manually tested:
+- User registration and login
+- Adding a transaction successfully
+- Transaction amount validation (rejecting amounts with more than two decimal places)
+- Backend and MongoDB connectivity
+
+Automated tests are not currently configured.
+
+## Known Limitations
+
+- Automated test coverage is not currently included.
+- The application requires a running MongoDB database.
+- Transaction history is limited to the latest 500 records.
+- A publicly hosted live demo is not currently available.
+
+## AI Development Tool Usage – Code0
+
+Code0, a VS Code extension, was used during development for the following activities:
+
+1. **Codebase Exploration:** Analysed the existing frontend and backend architecture.
+2. **Authentication Review:** Explored the registration, login and JWT authentication flow.
+3. **Validation Audit:** Reviewed transaction validation and identified areas for improvement.
+4. **Validation Enhancement:** Assisted in implementing category length, amount precision and date validation.
+5. **Syntax Verification:** Checked the updated transaction controller for JavaScript syntax errors.
+
+The suggested changes were reviewed, and the application was independently verified through manual testing.

@@ -81,7 +81,6 @@ spendsmart-mern/
 - The dashboard totals are calculated from the user's transactions. The transaction list is capped at the latest 500 records in this starter implementation.
 - Before deploying, use a strong secret, configure production CORS origins, enable HTTPS, and add automated tests.
 
-## Screenshots and Demo
 
 ## Application Screenshots
 
@@ -100,7 +99,6 @@ spendsmart-mern/
 ### Monthly Budgets
 ![Monthly Budgets](image-5.png)
 
-**Demo Video:** [Add your Google Drive demo video link here]
 
 ## Testing
 
